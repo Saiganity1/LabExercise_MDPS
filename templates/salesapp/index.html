@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Welcome | Sales Site{% endblock %}
+{% block content %}
+  <h1 class="h1">Welcome to Sales Site</h1>
+  <p class="p">This is a simple demo site for exploring Django. Use the links below to get started.</p>
+  <div class="actions">
+    <a class="btn btn--primary" href="{% url 'login' %}">Login</a>
+    <a class="btn" href="{% url 'about' %}">About Us</a>
+    <a class="btn" href="{% url 'contact' %}">Contact Us</a>
+  </div>
+  <footer>Built with Django.</footer>
+{% endblock %}
